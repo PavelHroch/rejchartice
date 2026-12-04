@@ -532,3 +532,6 @@ tagem, který CORS omezení nepodléhá.
   "OTEVÍRAVÉ VEN" je teď červeně. Výška S12–S14 2000 mm (dřív 2050/2050/1950, plochy přepočteny),
   S13 pravé (`strana_domu: { pravy: 1 }`, `OS-P`), S12 křídla prohozena na 1000 + 600 (širší vlevo).
   S12–S14 jen otvíravé (`O-L`/`O-P` místo `OS-`) — ven otevíravé nejdou sklopit. Zapsáno do Změn (4. 12.).
+- 2026-12-04 — Žaluzie/rolety z technických důvodů přenastaveny: venkovní žaluzie (komplet) jen O2a (1), O2b (1),
+  O4 (2) = 4 ks v přízemí; rolety (komplet) jen O6 (2) a O7 (3) v patře; ostatní 0 (O3 rolety zrušeny,
+  O2a/O2b rolety → žaluzie). Filtry teď Venkovní žaluzie 4, Rolety 5. Zapsáno do Změn (4. 12.) i s pozn.
