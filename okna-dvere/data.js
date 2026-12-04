@@ -40,6 +40,15 @@ const DATA = {
   },
   "zmeny": [
     {
+      "datum": "2026-12-04",
+      "polozky": [
+        "S12, S13, S14: otevíravé ven (dřív dovnitř).",
+        "S12, S13, S14: výška 2000 mm (dřív 2050 / 2050 / 1950).",
+        "S13: pravé (dřív levé).",
+        "S12: prohozená křídla — širší 1000 mm vlevo, užší 600 mm vpravo."
+      ]
+    },
+    {
       "datum": "2026-10-26",
       "polozky": [
         "D16 a D17: výška dveří 2100 mm (dřív 2200)."
@@ -367,16 +376,16 @@ const DATA = {
         "levnejsi_profil": true,
         "venkovni_parapet": false,
         "sirka_mm": 1600,
-        "vyska_mm": 2050,
-        "plocha_m2": 3.28,
+        "vyska_mm": 2000,
+        "plocha_m2": 3.2,
         "pocet": 1,
         "mistnosti": { "sklep": 1 },
         "strana_domu": { "pravy": 1 },
         "deleni": [
-          { "sirka_mm": 600, "otevirani": "OS-L" },
-          { "sirka_mm": 1000, "otevirani": "OS-P" }
+          { "sirka_mm": 1000, "otevirani": "OS-L" },
+          { "sirka_mm": 600, "otevirani": "OS-P" }
         ],
-        "smer_otevirani": "dovnitr",
+        "smer_otevirani": "ven",
         "zamek": "Ano - oboustranný",
         "venk_zaluzie": 0,
         "venk_zaluzie_priprava": 0,
@@ -390,15 +399,15 @@ const DATA = {
         "levnejsi_profil": true,
         "venkovni_parapet": false,
         "sirka_mm": 1000,
-        "vyska_mm": 2050,
-        "plocha_m2": 2.05,
+        "vyska_mm": 2000,
+        "plocha_m2": 2.0,
         "pocet": 1,
         "mistnosti": { "sklep": 1 },
-        "strana_domu": { "levy": 1 },
+        "strana_domu": { "pravy": 1 },
         "deleni": [
-          { "sirka_mm": 1000, "otevirani": "OS-L" }
+          { "sirka_mm": 1000, "otevirani": "OS-P" }
         ],
-        "smer_otevirani": "dovnitr",
+        "smer_otevirani": "ven",
         "zamek": "Ano - oboustranný",
         "venk_zaluzie": 0,
         "venk_zaluzie_priprava": 0,
@@ -412,15 +421,15 @@ const DATA = {
         "levnejsi_profil": true,
         "venkovni_parapet": false,
         "sirka_mm": 1000,
-        "vyska_mm": 1950,
-        "plocha_m2": 1.95,
+        "vyska_mm": 2000,
+        "plocha_m2": 2.0,
         "pocet": 2,
         "mistnosti": { "sklep": 2 },
         "strana_domu": { "levy": 2 },
         "deleni": [
           { "sirka_mm": 1000, "otevirani": "OS-L" }
         ],
-        "smer_otevirani": "dovnitr",
+        "smer_otevirani": "ven",
         "zamek": "Ano - oboustranný",
         "venk_zaluzie": 0,
         "venk_zaluzie_priprava": 0,
