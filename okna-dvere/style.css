@@ -417,14 +417,14 @@ section.group h2,
   border-color: var(--line) var(--line) var(--bg);
 }
 
-/* horní řádek: vlevo Změny na 1/4, vpravo Legenda (dekory, materiály, poznámky) na 3/4 */
+/* horní část: nahoře Změny (kartičky vedle sebe), pod nimi Legenda (dekory, materiály, poznámky) */
 .top-row {
   max-width: 1200px;
   margin: 0 auto;
   padding: 0 32px;
   display: grid;
-  grid-template-columns: 1fr 3fr;
-  gap: 28px;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
   align-items: start;
 }
 .top-row .top-title { margin-top: 24px; }
@@ -474,15 +474,18 @@ section.group h2,
 .notes ul { margin: 0; padding: 0; list-style: none; }
 .notes li + li { margin-top: 8px; }
 .notes b { color: var(--ink); }
-@media (max-width: 900px) {
-  .top-row { grid-template-columns: 1fr; gap: 0; }
-}
 
-/* přehled změn — kartička na každý den, nejnovější nahoře */
+/* přehled změn — kartička na každý den vedle sebe, nejnovější vlevo; když se nevejdou, scroll do strany */
 .changes-list {
   display: flex;
-  flex-direction: column;
-  gap: 10px;
+  flex-direction: row;
+  gap: 12px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  align-items: stretch;
+}
+.changes-list .change-card {
+  flex: 0 0 300px;
 }
 
 .change-card {
