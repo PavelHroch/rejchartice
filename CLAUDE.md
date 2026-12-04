@@ -535,3 +535,6 @@ tagem, který CORS omezení nepodléhá.
 - 2026-12-04 — Žaluzie/rolety z technických důvodů přenastaveny: venkovní žaluzie (komplet) jen O2a (1), O2b (1),
   O4 (2) = 4 ks v přízemí; rolety (komplet) jen O6 (2) a O7 (3) v patře; ostatní 0 (O3 rolety zrušeny,
   O2a/O2b rolety → žaluzie). Filtry teď Venkovní žaluzie 4, Rolety 5. Zapsáno do Změn (4. 12.) i s pozn.
+- 2026-12-04 — Horní část stránky oken: Změny jsou teď nahoře přes celou šířku, kartičky dnů vedle sebe v
+  řádku (`.changes-list` flex row, karta 300 px), když se nevejdou, scrolluje se do strany; Legenda je pod
+  nimi (`.top-row` jeden sloupec místo 1/4 + 3/4). Do Změn se nepíše (jen vzhled).
