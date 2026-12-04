@@ -45,7 +45,8 @@ const DATA = {
         "S12, S13, S14: otevíravé ven (dřív dovnitř).",
         "S12, S13, S14: výška 2000 mm (dřív 2050 / 2050 / 1950).",
         "S13: pravé (dřív levé).",
-        "S12: prohozená křídla — širší 1000 mm vlevo, užší 600 mm vpravo."
+        "S12: prohozená křídla — širší 1000 mm vlevo, užší 600 mm vpravo.",
+        "S12, S13, S14: jen otvíravé (dřív otvíravé + sklopné) — ven otevíravé nejdou sklopit."
       ]
     },
     {
@@ -382,8 +383,8 @@ const DATA = {
         "mistnosti": { "sklep": 1 },
         "strana_domu": { "pravy": 1 },
         "deleni": [
-          { "sirka_mm": 1000, "otevirani": "OS-L" },
-          { "sirka_mm": 600, "otevirani": "OS-P" }
+          { "sirka_mm": 1000, "otevirani": "O-L" },
+          { "sirka_mm": 600, "otevirani": "O-P" }
         ],
         "smer_otevirani": "ven",
         "zamek": "Ano - oboustranný",
@@ -405,7 +406,7 @@ const DATA = {
         "mistnosti": { "sklep": 1 },
         "strana_domu": { "pravy": 1 },
         "deleni": [
-          { "sirka_mm": 1000, "otevirani": "OS-P" }
+          { "sirka_mm": 1000, "otevirani": "O-P" }
         ],
         "smer_otevirani": "ven",
         "zamek": "Ano - oboustranný",
@@ -427,7 +428,7 @@ const DATA = {
         "mistnosti": { "sklep": 2 },
         "strana_domu": { "levy": 2 },
         "deleni": [
-          { "sirka_mm": 1000, "otevirani": "OS-L" }
+          { "sirka_mm": 1000, "otevirani": "O-L" }
         ],
         "smer_otevirani": "ven",
         "zamek": "Ano - oboustranný",

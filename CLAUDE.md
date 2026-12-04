@@ -531,4 +531,4 @@ tagem, který CORS omezení nepodléhá.
 - 2026-12-04 — S12–S14 (sklepní dveře) otevíravé ven (`smer_otevirani: "ven"`, dřív "dovnitr") — řádek
   "OTEVÍRAVÉ VEN" je teď červeně. Výška S12–S14 2000 mm (dřív 2050/2050/1950, plochy přepočteny),
   S13 pravé (`strana_domu: { pravy: 1 }`, `OS-P`), S12 křídla prohozena na 1000 + 600 (širší vlevo).
-  Zapsáno do Změn (4. 12.).
+  S12–S14 jen otvíravé (`O-L`/`O-P` místo `OS-`) — ven otevíravé nejdou sklopit. Zapsáno do Změn (4. 12.).
