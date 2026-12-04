@@ -46,7 +46,11 @@ const DATA = {
         "S12, S13, S14: výška 2000 mm (dřív 2050 / 2050 / 1950).",
         "S13: pravé (dřív levé).",
         "S12: prohozená křídla — širší 1000 mm vlevo, užší 600 mm vpravo.",
-        "S12, S13, S14: jen otvíravé (dřív otvíravé + sklopné) — ven otevíravé nejdou sklopit."
+        "S12, S13, S14: jen otvíravé (dřív otvíravé + sklopné) — ven otevíravé nejdou sklopit.",
+        "Pozn.: žaluzie a rolety upraveny z technických důvodů.",
+        "Přízemí — venkovní žaluzie jen na O2a, O2b a O4, celkem 4 ks (O2a/O2b dřív rolety, O3 rolety zrušeny).",
+        "Patro — rolety jen na O6 (2 ks, dřív 4) a O7 (3 ks, dřív 5).",
+        "Ostatní okna bez žaluzií i rolet."
       ]
     },
     {
@@ -126,9 +130,9 @@ const DATA = {
       "zamek": "Ano - oboustranný",
       "purenit_cm": 20,
       "sit_otevirani": 1,
-      "venk_zaluzie": 0,
+      "venk_zaluzie": 1,
       "venk_zaluzie_priprava": 0,
-      "rolety": 1,
+      "rolety": 0,
       "rolety_priprava": 0
     },
     {
@@ -152,9 +156,9 @@ const DATA = {
       "smer_otevirani": "dovnitr",
       "purenit_cm": 20,
       "sit_otevirani": 1,
-      "venk_zaluzie": 0,
+      "venk_zaluzie": 1,
       "venk_zaluzie_priprava": 0,
-      "rolety": 1,
+      "rolety": 0,
       "rolety_priprava": 0
     },
     {
@@ -177,7 +181,7 @@ const DATA = {
       "sit_fix": 1,
       "venk_zaluzie": 0,
       "venk_zaluzie_priprava": 0,
-      "rolety": 2,
+      "rolety": 0,
       "rolety_priprava": 0
     },
     {
@@ -248,7 +252,7 @@ const DATA = {
       "sit_fix": 4,
       "venk_zaluzie": 0,
       "venk_zaluzie_priprava": 0,
-      "rolety": 4,
+      "rolety": 2,
       "rolety_priprava": 0
     },
     {
@@ -271,7 +275,7 @@ const DATA = {
       "sit_fix": 5,
       "venk_zaluzie": 0,
       "venk_zaluzie_priprava": 0,
-      "rolety": 5,
+      "rolety": 3,
       "rolety_priprava": 0
     },
     {
