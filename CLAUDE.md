@@ -528,3 +528,7 @@ tagem, který CORS omezení nepodléhá.
 - 2026-11-23 — Půdorysy úpravy: Půdorys 2.NP a 2.NP vizualizace vedle sebe (půdorys vlevo, `.plan-row`, pod 900 px pod sebou).
 - 2026-11-23 — Půdorysy úpravy: vyměněn obrázek Půdorys 1.NP (`img/pudorys-1np.webp`, `?v=2` kvůli cache).
 - 2026-11-23 — Půdorysy úpravy: vyměněn obrázek Půdorys podkroví (`img/pudorys-podkrovi.webp`, `?v=2` kvůli cache).
+- 2026-12-04 — S12–S14 (sklepní dveře) otevíravé ven (`smer_otevirani: "ven"`, dřív "dovnitr") — řádek
+  "OTEVÍRAVÉ VEN" je teď červeně. Výška S12–S14 2000 mm (dřív 2050/2050/1950, plochy přepočteny),
+  S13 pravé (`strana_domu: { pravy: 1 }`, `OS-P`), S12 křídla prohozena na 1000 + 600 (širší vlevo).
+  Zapsáno do Změn (4. 12.).
