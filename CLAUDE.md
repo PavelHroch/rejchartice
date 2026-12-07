@@ -534,7 +534,12 @@ tagem, který CORS omezení nepodléhá.
   S12–S14 jen otvíravé (`O-L`/`O-P` místo `OS-`) — ven otevíravé nejdou sklopit. Zapsáno do Změn (4. 12.).
 - 2026-12-04 — Žaluzie/rolety z technických důvodů přenastaveny: venkovní žaluzie (komplet) jen O2a (1), O2b (1),
   O4 (2) = 4 ks v přízemí; rolety (komplet) jen O6 (2) a O7 (3) v patře; ostatní 0 (O3 rolety zrušeny,
-  O2a/O2b rolety → žaluzie). Filtry teď Venkovní žaluzie 4, Rolety 5. Zapsáno do Změn (4. 12.) i s pozn.
+  O2a/O2b rolety → žaluzie). Filtry teď Venkovní žaluzie 4, Rolety 5. Zapsáno do Změn i s pozn. (později přesunuto na kartičku 3. 12.).
 - 2026-12-04 — Horní část stránky oken: Změny jsou teď nahoře přes celou šířku, kartičky dnů vedle sebe v
   řádku (`.changes-list` flex row, karta 300 px), když se nevejdou, scrolluje se do strany; Legenda je pod
   nimi (`.top-row` jeden sloupec místo 1/4 + 3/4). Do Změn se nepíše (jen vzhled).
+- 2026-12-07 — Změny: kartičky jen tak vysoké jako obsah (`align-items: flex-start`), od 900 px šířka 46 % (vedle
+  sebe dvě a třetí vykukuje). Kartička 4. 12. rozdělena — žaluzie/rolety přesunuty na novou kartičku 3. 12.
+  (v `data.js` `zmeny`). Legenda přeskládána: vlevo na půlku Barvy, vpravo Dekory a pod nimi Poznámky
+  (`.legend-col` v `index.html`/CSS); dekory v pravé půlce jsou 4 v jednom řádku (grid 4 sloupce, náhledy 90 px
+  vysoké, `object-fit: cover`). Pod 900 px vše pod sebou.
