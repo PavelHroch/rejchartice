@@ -455,6 +455,8 @@ section.group h2,
   gap: 6px;
 }
 .legend-row .legend-card { margin-top: 0; }
+.legend-col { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+.legend-col .legend-card { margin-top: 0; }
 .legend-card.decor-card { margin-top: 0; padding: 14px 20px 16px; }
 @media (max-width: 900px) {
   .legend-row { grid-template-columns: 1fr; }
@@ -482,10 +484,14 @@ section.group h2,
   gap: 12px;
   overflow-x: auto;
   padding-bottom: 8px;
-  align-items: stretch;
+  align-items: flex-start; /* každá kartička jen tak vysoká, jak má obsah */
 }
 .changes-list .change-card {
   flex: 0 0 300px;
+}
+/* na větší obrazovce kartička lehce pod polovinu šířky — další karta vykukuje jako nápověda ke scrollu */
+@media (min-width: 900px) {
+  .changes-list .change-card { flex-basis: 46%; }
 }
 
 .change-card {
@@ -509,3 +515,18 @@ section.group h2,
   font-size: 14px;
   line-height: 1.55;
 }
+
+/* dekory v pravé půlce Legendy — všechny 4 skupiny v jednom řádku, menší náhledy */
+.legend-col .decor {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+.legend-col .decor-label { letter-spacing: 0.04em; font-size: 11px; white-space: nowrap; }
+.legend-col .decor-item img,
+.legend-col .decor-item.decor-photo img {
+  width: 100%;
+  height: 90px;
+  object-fit: cover;
+}
+.legend-col .decor-item figcaption { font-size: 13px; }
